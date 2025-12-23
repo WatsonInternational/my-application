@@ -1,0 +1,34 @@
+{
+  "name": "taskflow-pro",
+  "version": "1.0.0",
+  "description": "A modern task management platform with real-time collaboration",
+  "main": "server/index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run server:dev\" \"npm run client:dev\"",
+    "server:dev": "cd server && npm run dev",
+    "client:dev": "cd client && npm start",
+    "build": "npm run client:build && npm run server:build",
+    "test": "npm run client:test && npm run server:test",
+    "lint": "eslint . --ext .js,.jsx,.ts,.tsx",
+    "docker:build": "docker-compose build",
+    "docker:up": "docker-compose up -d"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mwatson/my-application.git"
+  },
+  "keywords": [
+    "task-management",
+    "productivity",
+    "collaboration",
+    "react",
+    "nodejs",
+    "postgresql"
+  ],
+  "author": "mwatson",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^7.6.0",
+    "eslint": "^8.45.0"
+  }
+}
